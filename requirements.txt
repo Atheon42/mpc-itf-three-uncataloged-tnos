@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+astropy>=6.0
+rebound>=4.0
+pillow>=10.0
+pytest>=8.0

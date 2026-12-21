@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this verification package, archival linkages, or orbital solutions, please cite the Zenodo preprint below."
+type: software
+title: "Topocentric N-Body Linkage of Three Uncataloged Trans-Neptunian Objects from the IAU Minor Planet Center Isolated Tracklet File"
+authors:
+  - family-names: "Li"
+    given-names: "Tianjian"
+    orcid: "https://orcid.org/0009-0002-4332-6564"
+    affiliation: "ATHEON"
+version: "v1.0.0"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.25476979"
+url: "https://github.com/Atheon42/mpc-itf-three-uncataloged-tnos"
+repository-code: "https://github.com/Atheon42/mpc-itf-three-uncataloged-tnos"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "Trans-Neptunian objects"
+  - "Kuiper belt"
+  - "Resonant Kuiper belt objects"
+  - "Minor Planet Center"
+  - "Isolated Tracklet File"
+  - "Orbit determination"
+  - "Astrometry"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Li"
+      given-names: "Tianjian"
+      orcid: "https://orcid.org/0009-0002-4332-6564"
+      affiliation: "ATHEON"
+  title: "Topocentric N-Body Linkage of Three Uncataloged Trans-Neptunian Objects from the IAU Minor Planet Center Isolated Tracklet File"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25476979"
+  url: "https://doi.org/10.5281/zenodo.25476979"
+  publisher:
+    name: "Zenodo"

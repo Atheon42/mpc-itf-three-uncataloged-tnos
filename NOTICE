@@ -1,0 +1,12 @@
+Atheon Horizon — Three Uncataloged Trans-Neptunian Objects from the IAU MPC ITF
+Copyright © 2026 Tianjian Li (ATHEON · https://atheonyx.com)
+Author: Tianjian Li (李天健) — ORCID: https://orcid.org/0009-0002-4332-6564
+
+Original code (scripts/, tests/) is licensed under the MIT License; the author's
+preprint (paper/), figures (figures/), and derived summary JSON
+(data/results/itf_three_worlds_summary.json) are licensed under CC BY 4.0.
+
+This work uses public data and services from the International Astronomical Union
+Minor Planet Center (MPC Isolated Tracklet File, Distant.txt, and WAMO API),
+CTIO 4 m Blanco/DECam (W84), Subaru Telescope (T09), NASA JPL Horizons and SBDB,
+IMCCE SkyBoT, Vera C. Rubin Observatory (X05), and DESI Legacy Imaging Surveys DR10.
